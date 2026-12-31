@@ -13,7 +13,11 @@
 
 English | [Chinese README](./README_CN.md)
 
-A modern LanceDB database management tool with a Navicat-like web UI. It supports connection management, table browsing, SQL queries, and data operations.
+Open a LanceDB connection, inspect a table and run a SQL query from the same window. The desktop client and self-hosted web UI share the same workflow.
+
+**[Download the desktop app](https://github.com/ximing/mancedb/releases/latest)** · [View screenshots](https://ximing.ren/works/mancedb/)
+
+Try a sample database first. Pick a table and check the column names and types before writing the query.
 
 ![Main UI](./assets/main.png)
 

@@ -13,7 +13,11 @@
 
 中文 | [English README](./README.md)
 
-一个现代化的 LanceDB 数据库管理工具，提供类似 Navicat 的 Web 管理界面，支持连接管理、表浏览、SQL 查询等功能。
+连接 LanceDB，浏览表结构和样例数据，再在同一个窗口里执行 SQL。可以安装桌面客户端，也可以自己部署 Web 管理界面。
+
+**[下载桌面版](https://github.com/ximing/mancedb/releases/latest)** · [查看界面图集](https://ximing.ren/works/mancedb/)
+
+第一次试用可以先连接一份样例库，选中数据表，对照列名和类型写一条查询。
 
 ![主界面](./assets/main.png)
 
